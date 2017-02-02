@@ -6,3 +6,10 @@ The binning of the GSAS file written from VULCAN is different from those from Ma
 
 1. VULCAN VDRIVE has a standard binning such that when the data is *Point Data*, the binning is logarithm from 5000 to 50000.
 2. All PyVDrive-generated workspace will have a property VDriveBin as True if a GSAS file from this workspace will have the VDRIVE standard binning.
+
+**Point data and Histogram**
+
+Most the algorithms in Mantid require that the input workspaces are histogram.
+Plotting tool need input vector X and vector Y have the same length, i.e., from a point data workspace.
+
+If the workspace has logarithm binning, then the Mantid algorithms pair, ConvertToHistogram() and ConvertToPointData(), cannot return a workspace with the exactly same binning.
