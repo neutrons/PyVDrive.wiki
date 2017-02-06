@@ -14,6 +14,8 @@ Refer to [issue #62](https://github.com/neutrons/PyVDrive/issues/62)
 Most the algorithms in Mantid require that the input workspaces are histogram.
 Plotting tool need input vector X and vector Y have the same length, i.e., from a point data workspace.
 
+If the workspace has logarithm binning, then the Mantid algorithms pair, ConvertToHistogram() and ConvertToPointData(), cannot return a workspace with the exactly same binning.
+
 ## GUI Features ##
 
 **Chopping Data**
@@ -21,5 +23,3 @@ Plotting tool need input vector X and vector Y have the same length, i.e., from 
 1. Chop a run by time and save the chopped data to NeXus files;
 2. Chop a run by time, reduce the chopped data, save them to GSAS file;
 3. Visualize chopped and reduced data;
-
-If the workspace has logarithm binning, then the Mantid algorithms pair, ConvertToHistogram() and ConvertToPointData(), cannot return a workspace with the exactly same binning.
