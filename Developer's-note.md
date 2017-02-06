@@ -20,6 +20,10 @@ If the workspace has logarithm binning, then the Mantid algorithms pair, Convert
 
 **Chopping Data**
 
-1. Chop a run by time and save the chopped data to NeXus files;
-2. Chop a run by time, reduce the chopped data, save them to GSAS file;
-3. Visualize chopped and reduced data;
+ * Chop a run by time and save the chopped data to NeXus files;
+ * Chop a run by time, reduce the chopped data, save them to GSAS file;
+ * Chop a run with arbitrary time segments;
+
+ * Set up time segments from plotted sample log interactively;
+
+ * Visualize chopped and reduced data;
