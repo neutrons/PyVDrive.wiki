@@ -6,12 +6,12 @@ Supported VDrive Command
 ========================
 
 VBIN
-++++
+----
 
 **VBIN** focuses and bins the data
 
 CHOP
-++++
+----
 
 **CHOP** slices the data
 
