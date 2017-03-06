@@ -5,6 +5,8 @@ Welcome to the PyVDrive wiki!
 Supported VDrive Command
 ========================
 
+PyVDrive supports VDrive commands, including *VBIN*, *CHOP*, *VPEAK*, *PLOT* and etc, by its command line window.
+
 VBIN
 ----
 
@@ -16,7 +18,7 @@ CHOP
 **CHOP** slices the data
 
 VPEAK
-+++++
+-----
 
 **VPEAK** is going to process Vanadium run by removing the vanadium peaks and smoothing the spectra.
 
