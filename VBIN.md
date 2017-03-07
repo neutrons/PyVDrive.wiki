@@ -9,14 +9,24 @@ Arguments
 Mandatory arguments
 ===================
 
-* IPTS
-* RUNS or CHOPRUN
+ * IPTS
+ * RUNS or CHOPRUN
 
 Optional arguments
 ==================
 
  * RUNE
  * RUNV
+ * TAG
+   - TAG='V': reduced data copied to /SNS/VULCAN/shared/Calibrationfiles/Instrument/Standard/Vanadium
+   - TAG='Si': reduced data copied to /SNS/VULCAN/shared/Calibrationfiles/Instrument/Standard/Si
+ * Mytofbmin
+ * Mytofbmax
+
+Coming soon
+===========
+
+ * OneBank
 
 
 Examples
