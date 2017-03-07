@@ -6,10 +6,18 @@ VBIN OR VDRIVEBIN
 Arguments
 ---------
 
-* IPTS (mandatory)
-* RUNS (mandatory)
-* RUNE (optional)
-* RUNV (optional)
+Mandatory arguments
+===================
+
+* IPTS
+* RUNS
+
+Optional arguments
+==================
+
+ * RUNE
+ * RUNV
+ * CHOPRUN
 
 
 Examples
