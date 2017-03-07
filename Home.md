@@ -20,7 +20,7 @@ CHOP
 VPEAK
 -----
 
-**VPEAK** is going to process Vanadium run by removing the vanadium peaks and smoothing the spectra.
+[**VPEAK**](https://github.com/neutrons/PyVDrive/wiki/VPEAK) processes Vanadium run by removing the vanadium peaks and smoothing the spectra.
 
 PyVDrive GUI
 ============
