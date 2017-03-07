@@ -23,7 +23,7 @@ Optional arguments
       * sample logs are written to *.../Vanadium/VRecord.txt*
    - TAG='Si':
       * reduced data copied to */SNS/VULCAN/shared/Calibrationfiles/Instrument/Standard/Si*
-      * sample logs are written to *.../Si/SiRecord.txt"
+      * sample logs are written to *.../Si/SiRecord.txt*
  * Mytofbmin
  * Mytofbmax
 
