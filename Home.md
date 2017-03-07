@@ -10,7 +10,7 @@ PyVDrive supports VDrive commands, including *VBIN*, *CHOP*, *VPEAK*, *PLOT* and
 VBIN
 ----
 
-**VBIN** focuses and bins the data
+[**VBIN**](https://github.com/neutrons/PyVDrive/wiki/VIN) focuses and bins the data. 
 
 CHOP
 ----
