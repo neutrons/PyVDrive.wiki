@@ -17,10 +17,20 @@ CHOP
 
 [**CHOP**](https://github.com/neutrons/PyVDrive/wiki/CHOP) slices and reduces the data.
 
+VMERGE
+------
+
+VMERGE merges runs and ...
+
 VPEAK
 -----
 
 [**VPEAK**](https://github.com/neutrons/PyVDrive/wiki/VPEAK) processes Vanadium run by removing the vanadium peaks and smoothing the spectra.
+
+VIEW
+----
+
+VIEW visualizes the reduced data in 2D and 3D.
 
 PyVDrive GUI
 ============
