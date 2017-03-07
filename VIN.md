@@ -10,14 +10,13 @@ Mandatory arguments
 ===================
 
 * IPTS
-* RUNS
+* RUNS or CHOPRUN
 
 Optional arguments
 ==================
 
  * RUNE
  * RUNV
- * CHOPRUN
 
 
 Examples
