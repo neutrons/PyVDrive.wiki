@@ -12,6 +12,7 @@ Mandatory arguments
   * IPTS: IPTS number
   * RUNS: First run number
   * dbin or loadframe
+  * OUTPUT:
 
 Optional arguments
 ==================
@@ -20,3 +21,13 @@ Optional arguments
   * loadframe: chop load frame data
   * DRYRUN: if equal to 1, then it is a dry run to check input and output
   * HELP: the Log Picker Window will be launched and set up with given RUN number
+
+Coming soon
+===========
+
+  * bin
+
+Examples
+--------
+
+  * CHOP, IPTS=14094, RUNS=96450, dbin=60,loadframe=1,bin=1,DRYRUN=1
