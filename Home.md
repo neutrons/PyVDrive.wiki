@@ -20,7 +20,7 @@ CHOP
 VMERGE
 ------
 
-VMERGE merges runs and ...
+[**VMERGE**](https://github.com/neutrons/PyVDrive/wiki/VMERGE) merges runs together and reduce to GSAS
 
 VPEAK
 -----
