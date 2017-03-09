@@ -19,3 +19,8 @@ Optional arguments
   * OneBank   : Add 2 bank data together (=1).
   * Shift     : the chopper center is shift to large lambda aggressively.
   * OUTPUT    : the directory where the smooth vanadium gsas file will be saved other than default.
+
+Results
+-------
+
+  * By default the peak-stripped and smoothed vanadium data in GSAS format will be written to */SNS/VULCAN/shared/Calibration/Instrument/Vanadium/* and the GSAS file name should be *12345-s.gda*, where 12345 is the run number of the vanadium run.
