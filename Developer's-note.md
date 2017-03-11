@@ -1,3 +1,9 @@
+Quick Reference
+---------------
+
+* Export chopped sample log files (CHOP: FURNACE or LOADFRAME): reduce_Vulcan.generate_sliced_logs(self, ws_name_list)
+
+
 ## Mantid Workspace Related Issues ##
 
 **About Binning**
