@@ -21,11 +21,7 @@ Optional arguments
   * loadframe: chop load frame data
   * DRYRUN: if equal to 1, then it is a dry run to check input and output
   * HELP: the Log Picker Window will be launched and set up with given RUN number
-
-Coming soon
-===========
-
-  * bin
+  * bin: focus the chopped data and exported to gsas format.
 
 Examples
 --------
