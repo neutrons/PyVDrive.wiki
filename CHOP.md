@@ -23,11 +23,17 @@ Optional arguments
   * HELP: the Log Picker Window will be launched and set up with given RUN number
   * bin: focus the chopped data and exported to gsas format.
 
-Examples
---------
+Examples/Benchmarks
+-------------------
+
+For each release, the following commands shall work correctly.
 
   * CHOP, IPTS=14094, RUNS=96450, dbin=60,loadframe=1,bin=1,DRYRUN=1
 
   * CHOP,IPTS=17263,RUNS=112811,DBIN=300,FURNACE=1,OUTPUT=/home/wzz/Projects/workspaces/VDrive/beta_test: 
 
     Chop the original event file by time with 300 seconds step.  The chopped data are saved to NeXus format.
+
+  * chop,ipts=19435,runs=147049,dbin=660,bin=1,loadframe=1,runv=136773
+
+  * chop,ipts=19435,runs=147028,dbin=2,bin=1,loadframe=1,runv=136773
