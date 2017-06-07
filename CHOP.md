@@ -34,6 +34,10 @@ For each release, the following commands shall work correctly.
 
     Chop the original event file by time with 300 seconds step.  The chopped data are saved to NeXus format.
 
+  * chop, ipts=17566, runs=136841, dbin=60, loadframe=1 
+
+    chop, ipts=17566, runs=136841, dbin=60, loadframe=1, output=/tmp/
+
   * chop,ipts=19435,runs=147049,dbin=660,bin=1,loadframe=1,runv=136773
 
   * chop,ipts=19435,runs=147028,dbin=2,bin=1,loadframe=1,runv=136773
