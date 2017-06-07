@@ -41,3 +41,8 @@ For each release, the following commands shall work correctly.
   * chop,ipts=19435,runs=147049,dbin=660,bin=1,loadframe=1,runv=136773
 
   * chop,ipts=19435,runs=147028,dbin=2,bin=1,loadframe=1,runv=136773
+
+  * chop, ipts=17414, runs=109021, dbin=1200, dt=600, loadframe=1
+
+  * chop, ipts=17414, runs=133243, bin=1, loadframe=1, pickdata='/SNS/VULCAN/IPTS-17414/shared/pickdata/pickdata_1HWQAGE.txt', pulsetime=1  
+
