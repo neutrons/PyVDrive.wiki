@@ -24,3 +24,8 @@ Results
 -------
 
   * By default the peak-stripped and smoothed vanadium data in GSAS format will be written to */SNS/VULCAN/shared/Calibration/Instrument/Vanadium/* and the GSAS file name should be *12345-s.gda*, where 12345 is the run number of the vanadium run.
+
+Examples (Benchmark)
+--------------------
+ * VPEAK,ITPS=16062,RUNV=98237,SHIFT=1, output='/tmp'
+
