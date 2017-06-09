@@ -46,3 +46,8 @@ For each release, the following commands shall work correctly.
 
   * chop, ipts=17414, runs=133243, bin=1, loadframe=1, pickdata='/SNS/VULCAN/IPTS-17414/shared/pickdata/pickdata_1HWQAGE.txt', pulsetime=1  
 
+In progress
+===========
+ 
+ * CHOP,IPTS=13183,RUNS=68607,PICKDATA="/SNS/VULCAN/IPTS-13183/shared/variablechop_serration_2nd series_4.txt",BIN=1,LOADFRAME=1,PULSETIME=1,output=/home/wzz/Projects/workspaces/VDrive/beta_test/IPTS-13183/shared
+
