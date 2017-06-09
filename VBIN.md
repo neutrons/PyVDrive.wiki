@@ -33,11 +33,12 @@ Coming soon
  * OneBank
 
 
-Examples
---------
+Examples (Benchmark)
+--------------------
 
-* VDRIVEBIN, IPTS=1000, RUNS=2000, RUNE=2099
-* VBIN,IPTS=14094,RUNS=96450,RUNE=96451
-* VBIN,IPTS=14094,RUNS=96450,RUNV=95542
-* vbin, ipts=17414, choprun=109021, runs=1, rune=99 
+ * VDRIVEBIN, IPTS=1000, RUNS=2000, RUNE=2099
+ * VBIN,IPTS=14094,RUNS=96450,RUNE=96451
+ * VBIN,IPTS=14094,RUNS=96450,RUNV=95542
+ * VBIN,ITPS=16062,RUNS=98237,TAG='V', OUTPUT='/tmp'
+ * vbin, ipts=17414, choprun=109021, runs=1, rune=99 
 
