@@ -30,7 +30,7 @@ VPEAK
 VIEW
 ----
 
-[**VIEW**] (https://github.com/neutrons/PyVDrive/wiki/VIEW) visualizes the reduced data in 2D and 3D.
+[**VIEW**](https://github.com/neutrons/PyVDrive/wiki/VIEW) visualizes the reduced data in 2D and 3D.
 
 PyVDrive GUI
 ============
