@@ -31,9 +31,11 @@ For each release, the following commands shall work correctly.
 
   * CHOP, IPTS=14094, RUNS=96450, dbin=60,loadframe=1,bin=1,DRYRUN=1
 
-  * CHOP,IPTS=17263,RUNS=112811,DBIN=300,FURNACE=1,OUTPUT=/home/wzz/Projects/workspaces/VDrive/beta_test: 
+  * CHOP,IPTS=17263,RUNS=112811,DBIN=300,FURNACE=1,OUTPUT=/home/wzz/Projects/workspaces/VDrive/beta_test
 
     Chop the original event file by time with 300 seconds step.  The chopped data are saved to NeXus format.
+
+  * CHOP,IPTS=17263,RUNS=112604,DBIN=150,FURNACE=1,BIN=1,OUTPUT=/home/wzz/Projects/workspaces/VDrive/beta_test/IPTS-17263/shared"
 
   * chop, ipts=17566, runs=136841, dbin=60, loadframe=1 
 
