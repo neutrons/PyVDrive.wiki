@@ -2,8 +2,7 @@ Examples (Benchmark)
 --------------------
 
  * view, ipts=16222, runs=122419
- * view, ipts=16222, runs=122419, rune=122647, maxv=2.2 ???
-
+ * view, ipts=16222, runs=122419, rune=122647
 
 In progress
 ===========
