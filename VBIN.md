@@ -31,6 +31,7 @@ Coming soon
 ===========
 
  * OneBank
+ * Bin Size and Bin Range
 
 
 Examples (Benchmark)
