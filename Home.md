@@ -2,6 +2,11 @@ Welcome to the PyVDrive wiki!
 
 [Developer's note](https://github.com/neutrons/PyVDrive/wiki/Developer's-note)
 
+Live Data Reduction and Visualization
+=====================================
+
+PyVDrive supports [**live data reduction and visualization**](https://github.com/neutrons/PyVDrive/wiki/VBIN)  for Vulcan. 
+
 Supported VDrive Command
 ========================
 
