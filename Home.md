@@ -22,4 +22,6 @@ PyVDrive GUI
 ============
 
 
-# Demo [See](https://github.com/neutrons/PyVDrive/wiki/Demo)
+# Demo 
+
+[See](https://github.com/neutrons/PyVDrive/wiki/Demo)
