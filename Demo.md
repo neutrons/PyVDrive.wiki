@@ -4,4 +4,5 @@
 
 **Run** 167660
 
-VDrive command: '''Run: vbin,ipts=21356,runs=167660,output='/tmp''''
+VDrive command: 
+  `Run: vbin,ipts=21356,runs=167660,output='/tmp'`
