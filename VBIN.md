@@ -37,6 +37,8 @@ Coming soon
 Examples (Benchmark)
 --------------------
 
+**These are pre-nED examples.  They are too old.**
+
  * VDRIVEBIN, IPTS=1000, RUNS=2000, RUNE=2099
  * VBIN,IPTS=14094,RUNS=96450,RUNE=96451
  * VBIN,IPTS=14094,RUNS=96450,RUNV=95542
