@@ -21,6 +21,7 @@ PyVDrive supports VDrive commands, including *VBIN*, *CHOP*, *VPEAK*, *PLOT* and
 PyVDrive GUI
 ============
 
+* [IPython/VDRIVE-command Console](https://github.com/neutrons/PyVDrive/wiki/IPython-VDRIVE-command-Console-UI): is also the entry point for PyVDrive.
 
 # Demo 
 
