@@ -37,7 +37,7 @@ It contains 3 tabs.
 
 It shows information for all the workspaces in Mantid's Analysis Data Service.  This is designed for power users and developers.
 
-### Plotting canvas
+### Matplotlib canvas
 
 Workspace data can be plot on this canvas with command _plot_.
 
