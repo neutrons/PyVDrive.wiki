@@ -1,6 +1,16 @@
 ## Brief Description
 
+The IPython/VDRIVE-command console UI is the main GUI of PyVDrive to reduced VULCAN data. 
+
 ## How to launch
+
+On SNS's analysis cluster, 
+1. launch a terminal
+2. execute
+   ```
+   > vulcan.pyvdrive
+   ```
+3. then this UI will be launched.
 
 ## Detailed features
 
