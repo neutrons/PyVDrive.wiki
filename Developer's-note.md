@@ -6,15 +6,11 @@
 Every merge to master is required to pass system test.
 
 
-Quick Reference
----------------
-
-* Export chopped sample log files (CHOP: FURNACE or LOADFRAME): reduce_Vulcan.generate_sliced_logs(self, ws_name_list)
-
+# Developer's note
 
 ## Mantid Workspace Related Issues ##
 
-**About Binning**
+### Binning
 
 The binning of the GSAS file written from VULCAN is different from those from Mantid without special manipulation.
 
