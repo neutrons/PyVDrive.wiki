@@ -2,7 +2,7 @@
 
 ## System test
 
-[_System test_]() is adopted to insure the integrity of **PyVDrive**.
+[System test]() is adopted to insure the integrity of **PyVDrive**.
 Every merge to master is required to pass system test.
 
 
