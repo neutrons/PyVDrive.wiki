@@ -2,7 +2,7 @@
 
 ## System test
 
-[System test]() is adopted to insure the integrity of **PyVDrive**.
+[System test](https://github.com/neutrons/PyVDrive/wiki/System-tes) is adopted to insure the integrity of **PyVDrive**.
 Every merge to master is required to pass system test.
 
 
