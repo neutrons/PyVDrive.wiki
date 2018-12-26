@@ -8,6 +8,14 @@ Every merge to master is required to pass system test.
 
 # Developer's note
 
+## Working with VDRIVE
+
+PyVDrive, in current phase, is mainly in charge of VULCAN's data reduction.
+Its outputs shall be acceptable by VDRIVE,
+whose main functionality is engineering data analysis.
+
+The details about the seamless connection between these two software is described [here](https://github.com/neutrons/PyVDrive/wiki/Working-with-VDRIVE).
+
 ## Mantid Workspace Related Issues ##
 
 ### Binning
