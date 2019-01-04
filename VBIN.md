@@ -5,17 +5,17 @@ VBIN OR VDRIVEBIN
 
 ## Examples (Benchmark)
 
- - Simple binning:
+### Simple binning:
 
    **VBIN,IPTS=20280,RUNS=169186**
 
    * Output directory: by default the result will be written to ```/SNS/VULCAN/IPTS-20280/shared/binned_data/```
    * Output file: ```169186.gda```
 
- - Multiple run binning: 
-   ```
-   VBIN,IPTS=20280,RUNS=169186, RUNE=169188
-   ```
+### Multiple run binning: 
+
+   **VBIN,IPTS=20280,RUNS=169186, RUNE=169188**
+ 
    * Output directory: by default the result will be written to ```/SNS/VULCAN/IPTS-20280/shared/binned_data/```
    * Output file: ```169186.gda```, ```169187.gda```, ```169188.gda```
 
