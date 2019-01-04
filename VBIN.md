@@ -5,10 +5,9 @@ VBIN OR VDRIVEBIN
 
 ## Examples (Benchmark)
 
-
  - Simple binning:
    ```
-   VBIN,IPTS=20280,RUNS=169186
+   **VBIN,IPTS=20280,RUNS=169186**
    ```
    * Output directory: by default the result will be written to ```/SNS/VULCAN/IPTS-20280/shared/binned_data/```
    * Output file: ```169186.gda```
@@ -53,4 +52,4 @@ VBIN OR VDRIVEBIN
 
 ## Detailed Information
 
-For power uses and instrument team, go to this [page]() for detailed information.
+For power uses and instrument team, go to this [page](https://github.com/neutrons/PyVDrive/wiki/VBIN-In-Details) for detailed information.
