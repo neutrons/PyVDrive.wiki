@@ -6,9 +6,9 @@ VBIN OR VDRIVEBIN
 ## Examples (Benchmark)
 
  - Simple binning:
-   ```
+
    **VBIN,IPTS=20280,RUNS=169186**
-   ```
+
    * Output directory: by default the result will be written to ```/SNS/VULCAN/IPTS-20280/shared/binned_data/```
    * Output file: ```169186.gda```
 
