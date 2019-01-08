@@ -1,58 +1,96 @@
-Alias
-=====
+## Brief Description
+
+Command **CHOP** is used to chop one or several runs by time or sample log values and optionally bin the chopped data.
+
+
+### Alias
 
 CHOP
 
-Arguments
-=========
 
-Mandatory arguments
--------------------
+## Examples
 
-  * IPTS: IPTS number
-  * RUNS: First run number
-  * dbin or loadframe
-  * OUTPUT:
+### Simple chop without focusing (binning)
 
-Optional arguments
-------------------
+   **CHOP, IPTS=20280, RUNS=169173, DBIN=300, BIN=0**
 
-  * RUNE: Last run number (if not specified, then only 1 run will be processed)
-  * dbin: time step for binning interval
-  * loadframe: chop load frame data
-  * DRYRUN: if equal to 1, then it is a dry run to check input and output
-  * HELP: the Log Picker Window will be launched and set up with given RUN number
-  * bin: focus the chopped data and exported to gsas format.
-
-Examples/Benchmarks
-===================
-
-For each release, the following commands shall work correctly.
-
-  * CHOP, IPTS=14094, RUNS=96450, dbin=60,loadframe=1,bin=1,DRYRUN=1
-
-  * CHOP,IPTS=17263,RUNS=112811,DBIN=300,FURNACE=1,OUTPUT=/home/wzz/Projects/workspaces/VDrive/beta_test
-
-    Chop the original event file by time with 300 seconds step.  The chopped data are saved to NeXus format.
-
-  * CHOP,IPTS=17263,RUNS=112604,DBIN=150,FURNACE=1,BIN=1,OUTPUT=/home/wzz/Projects/workspaces/VDrive/beta_test/IPTS-17263/shared"
-
-  * chop, ipts=17566, runs=136841, dbin=60, loadframe=1 
-
-    chop, ipts=17566, runs=136841, dbin=60, loadframe=1, output=/tmp/
-
-  * chop,ipts=19435,runs=147049,dbin=660,bin=1,loadframe=1,runv=136773
-
-  * chop,ipts=19435,runs=147028,dbin=2,bin=1,loadframe=1,runv=136773
-
-  * chop, ipts=17414, runs=109021, dbin=1200, dt=600, loadframe=1
-
-  * chop, ipts=17414, runs=133243, bin=1, loadframe=1, pickdata='/SNS/VULCAN/IPTS-17414/shared/pickdata/pickdata_1HWQAGE.txt', pulsetime=1  
-
- * CHOP,IPTS=13183,RUNS=68607,PICKDATA="/SNS/VULCAN/IPTS-13183/shared/variablechop_serration_2nd series_4.txt",BIN=1,LOADFRAME=1,PULSETIME=1,output=/home/wzz/Projects/workspaces/VDrive/beta_test/IPTS-13183/shared
-
-In progress
------------
- 
+   This command will 
+   1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by every 300 seconds
+   2. Do diffraction focus to each sliced segment and output as GSAS files
+   3. Save chopped workspaces to Mantid _Processed NeXus_ file
 
 
+### Simple chop by time with reduction
+
+   **CHOP, IPTS=20280, RUNS=169173, DBIN=300**
+
+   This command will 
+   1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by every 300 seconds
+   2. Do diffraction focus to each sliced segment and output as GSAS files
+   3. Save GSAS to /SNS/VULCAN/IPTS-20280/shared/binned_data/169173
+
+
+### Simple chop by time with reduction with start and stop time
+
+   **CHOP, IPTS=20280, RUNS=169173, DBIN=300, StartTime=xx, StopTime=xx**
+
+   This command will 
+   1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by every 300 seconds starting from xx seconds and stoping at xx seconds from run start time
+   2. Do diffraction focus to each sliced segment and output as GSAS files
+   3. Save GSAS to /SNS/VULCAN/IPTS-20280/shared/binned_data/169173
+
+
+### Simple chop by sample log value with reduction
+
+   **CHOP, IPTS=20280, RUNS=169173, LOG='TEMP',START=xx,STOP=xx,BinFolder='/tmp/sliced169173**
+
+   This command will 
+   1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by every 300 seconds
+   2. Do diffraction focus to each sliced segment and output as GSAS files
+   3. Save GSAS to /tmp/sliced169173
+
+
+### Simple chop by sample log value with reduction and limited by start and stop time
+
+   **CHOP, IPTS=20280, RUNS=169173, LOG='TEMP',START=xx,STOP=xx,STARTTIME=2,StopTime=100,BinFolder='/tmp/sliced169173**
+
+   This command will 
+   1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by sample log value from xx to xx with step xx.
+   1. All events before _start time_ xx is excluded
+   1. All events after _stop time_ xx is excluded
+   1. Do diffraction focus to each sliced segment and output as GSAS files
+   1. Save GSAS to /tmp/sliced169173
+
+
+
+### Chopping by user-specified segments:
+
+   **CHOP,IPTS=20280,RUNS=169173,PICKDATA=/tmp/mytimebins.txt,BinFolder='/tmp/sliced169173**
+
+   This command will
+   1. Import the user specified chop time from /tmp/mytimebins.txt
+   1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by the time segment imported
+   1. All events before _start time_ xx is excluded
+   1. All events after _stop time_ xx is excluded
+   1. Do diffraction focus to each sliced segment and output as GSAS files
+   1. Save GSAS to /tmp/sliced169173
+
+#### Format of _PickData_ (time segment)
+
+
+
+
+### Chopping and focusing with vanadium normalization:
+
+
+### Chopping and focusing with user specified masks
+
+
+### Chopping and focusing with user specified ROI (region of interests)
+
+
+### Chopping and focusing to non-default number of banks
+
+    - The default number of banks for nED (but pre-Vulcan-X) runs is 3.
+    - The default number of banks for pre-nED runs is 2.
+    
