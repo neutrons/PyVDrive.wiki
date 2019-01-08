@@ -10,7 +10,9 @@ CHOP
 
 ### Simple chop without focusing (binning)
 
-#### CHOP, IPTS=20280, RUNS=169173, DBIN=300, BIN=0**
+#### 
+
+ - **_CHOP, IPTS=20280, RUNS=169173, DBIN=300, BIN=0_**
 
    This command will 
    1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by every 300 seconds
