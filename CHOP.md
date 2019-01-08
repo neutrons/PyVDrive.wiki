@@ -2,11 +2,9 @@
 
 Command **CHOP** is used to chop one or several runs by time or sample log values and optionally bin the chopped data.
 
-
 ### Alias
 
 CHOP
-
 
 ## Examples
 
@@ -94,3 +92,6 @@ CHOP
     - The default number of banks for nED (but pre-Vulcan-X) runs is 3.
     - The default number of banks for pre-nED runs is 2.
     
+## Detailed Information of CHOP
+
+Please see [detailed CHOP document](https://github.com/neutrons/PyVDrive/wiki/CHOP-in-Details) for power users and instrument team.
