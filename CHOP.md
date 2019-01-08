@@ -10,7 +10,7 @@ CHOP
 
 ### Simple chop without focusing (binning)
 
-   **CHOP, IPTS=20280, RUNS=169173, DBIN=300, BIN=0**
+#### CHOP, IPTS=20280, RUNS=169173, DBIN=300, BIN=0**
 
    This command will 
    1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by every 300 seconds
@@ -50,7 +50,7 @@ CHOP
 
 ### Simple chop by sample log value with reduction and limited by start and stop time
 
-   **CHOP, IPTS=20280, RUNS=169173, LOG='TEMP',START=xx,STOP=xx,STARTTIME=2,StopTime=100,BinFolder='/tmp/sliced169173**
+#### CHOP, IPTS=20280, RUNS=169173, LOG='TEMP',START=xx,STOP=xx,STARTTIME=2,StopTime=100,BinFolder='/tmp/sliced169173**
 
    This command will 
    1. Slice /SNS/VULCAN/IPTS-20280/nexus/VULCAN_169173.nxs.h5 by sample log value from xx to xx with step xx.
