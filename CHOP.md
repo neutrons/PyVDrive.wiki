@@ -183,23 +183,6 @@ CHOP
   - Line 2: 
   - ...
   - Line n:
-
-### Chopping and focusing with vanadium normalization:
-
- - **_CHOP,IPTS=20280,RUNS=169173,PICKDATA=/tmp/mytimebins.txt,VRUN=XXX_**
-
-### Chopping and focusing with user specified masks
-
- - **_CHOP,IPTS=20280,RUNS=169173,PICKDATA=/tmp/mytimebins.txt,masks=[XXX.xml, YYY.xml]_**
-
-### Chopping and focusing with user specified ROI (region of interests)
-
- - **_CHOP,IPTS=20280,RUNS=169173,PICKDATA=/tmp/mytimebins.txt,rois=[XXX.xml, YYY.xml]_**
-
-### Chopping and focusing to non-default number of banks
-
-  - The default number of banks for nED (but pre-Vulcan-X) runs is 3.
-  - The default number of banks for pre-nED runs is 2.
     
 ## Detailed Information of CHOP
 
