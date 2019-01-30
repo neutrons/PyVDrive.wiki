@@ -1,0 +1,16 @@
+## Brief Description
+
+The _Peak Processing_ UI is the GUI in PyVDrive supporting peak processing, including but not being limited to
+ 1. picking single peaks
+ 2. processing vanadium spectrum
+ 3. single peak fitting (near future) 
+
+## How to launch
+
+On SNS's analysis cluster, 
+1. launch a terminal
+2. execute
+   ```
+   > vulcan.pyvdrive -p
+   ```
+3. then this UI will be launched.
