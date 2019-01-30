@@ -4,6 +4,8 @@ Welcome to the PyVDrive User Manual!
 
 * [IPython/VDRIVE-command Console](https://github.com/neutrons/PyVDrive/wiki/IPython-VDRIVE-command-Console-UI): is also the entry point for PyVDrive.
 
+* [Peak Processing User Interface](https://github.com/neutrons/PyVDrive/wiki/Peak-Procssing-UI)
+
 ## Supported VDrive Command
 
 PyVDrive supports VDRIVE commands, including *VBIN*, *CHOP*, *VPEAK*, *PLOT* and etc, by its command line window.
