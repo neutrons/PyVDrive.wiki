@@ -14,3 +14,9 @@ On SNS's analysis cluster,
    > vulcan.pyvdrive -p
    ```
 3. then this UI will be launched.
+
+## How to select single peaks
+
+VDRIVE requires a GAS-compatible single peak file to do single peak fitting.  Here introduces the workflow to select and export peaks.
+
+![Step 1](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/1_choose_gsas.png)
