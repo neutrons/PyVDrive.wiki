@@ -25,6 +25,6 @@ VDRIVE requires a GAS-compatible single peak file to do single peak fitting.  He
 
 - Step 3 ![Step 3](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/3_select_peaks.png)
 
-- Step 3 ![Step 4](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/4_group_peaks.png.png)
+- Step 4 ![Step 4](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/4_group_peaks.png)
 
-- Step 3 ![Step 5](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/5_edit_peak_info.png)
+- Step 5 ![Step 5](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/5_edit_peak_info.png)
