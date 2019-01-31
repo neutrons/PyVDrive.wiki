@@ -19,4 +19,6 @@ On SNS's analysis cluster,
 
 VDRIVE requires a GAS-compatible single peak file to do single peak fitting.  Here introduces the workflow to select and export peaks.
 
-![Step 1](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/1_choose_gsas.png)
+- Step 1 ![Step 1](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/1_choose_gsas.png)
+
+- Step 2 ![Step 2](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/2_enter_peak_pick_mode.png)
