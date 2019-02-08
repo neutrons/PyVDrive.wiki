@@ -6,14 +6,14 @@ The IPython/VDRIVE-command console UI is the main GUI of PyVDrive to reduced VUL
 
 On SNS's analysis cluster, 
 
-- Step 1 ![Step 1: type command to launch PyVDrive](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step1_terminal.png)
+- Step 1: : type command to launch PyVDrive ![Step 1](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step1_terminal.png)
 
    In a terminal/console, execute
    ```
    > vulcan.pyvdrive
    ```
 
-- Step 2 ![Step 2: launched PyVDrive command line GUI](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step2_launched.png)
+- Step 2: launched PyVDrive command line GUI ![Step 2](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step2_launched.png)
 
 
 
