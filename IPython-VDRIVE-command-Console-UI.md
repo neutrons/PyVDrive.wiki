@@ -16,6 +16,16 @@ On SNS's analysis cluster,
 - Step 2: launched PyVDrive command line GUI ![Step 2](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step2_launched.png)
 
 
+- Step 3: Type command to view manual ![Step 3](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step3_realtime_manual.png)
+
+ ![Step 3B](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step3_realtime_manual2.png)
+
+
+- Step 4: Launch data chopping assistant GUI ![Step 5](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step4_launch_chopGUI.png)
+
+  ![Step 5](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/ 	step5_chopGUI_launched.png)
+
+
 
 ## Detailed features
 
