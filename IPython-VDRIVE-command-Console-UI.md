@@ -23,7 +23,7 @@ On SNS's analysis cluster,
 
 - Step 4: Launch data chopping assistant GUI ![Step 5](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/step4_launch_chopGUI.png)
 
-  ![Step 5](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/ 	step5_chopGUI_launched.png)
+ ![Step 4B](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/terminal_view/ step5_chopGUI_launched.png)
 
 
 
