@@ -1,18 +1,18 @@
-Alias
-=====
+### Alias
 
 VMERGE
 
-Arguments
-=========
+## Examples
 
-Mandatory arguments
--------------------
+## Arguments (advanced user)
+
+### Mandatory arguments
 
   * IPTS: IPTS number
   * RUNFILE: Name of the file containing runs to merge
 
-Optional arguments
-------------------
+### Optional arguments
 
   * CHOPRUN: ... ...
+  * VRUN: 
+  * BINFOLDER: 
