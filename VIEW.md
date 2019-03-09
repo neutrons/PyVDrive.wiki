@@ -1,5 +1,4 @@
-Examples (Benchmark)
---------------------
+## Examples (Benchmark)
 
  * view, ipts=16222, runs=122419
  * view, ipts=16222, runs=122419, rune=122647
