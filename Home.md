@@ -4,6 +4,8 @@ Welcome to the PyVDrive User Manual!
 
 * [IPython/VDRIVE-command Console](https://github.com/neutrons/PyVDrive/wiki/IPython-VDRIVE-command-Console-UI): is also the entry point for PyVDrive.
 
+* [Chopping assistant user interface]()
+
 * [Peak Processing User Interface](https://github.com/neutrons/PyVDrive/wiki/Peak-Procssing-UI)
 
 ## Supported VDrive Command
