@@ -51,14 +51,14 @@ If the workspace has logarithm binning, then the Mantid algorithms pair, Convert
 
 ### Event filtering (data chopping) assistant UI
 
- - [] Use case 1: switch to _manual mode_ and there is no previously selected or loaded slicers
+ - [ ] Use case 1: switch to _manual mode_ and there is no previously selected or loaded slicers
    - remove all the highlighted slicers on sample log
    - show the slicer table
 
-- [] Use case 2: switch to _manual mode_ and there is previously selected or loaded slicers
+- [ ] Use case 2: switch to _manual mode_ and there is previously selected or loaded slicers
    - remove all the highlighted slicers on sample log
    - show the slicer table
    - draw slicers (indicators) on graph
 
-- [] Use case 3: switch from _manual mode_ to others
+- [ ] Use case 3: switch from _manual mode_ to others
    -  remove all the slicers (indicators) on graph
