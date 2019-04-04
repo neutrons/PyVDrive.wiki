@@ -34,15 +34,31 @@ Plotting tool need input vector X and vector Y have the same length, i.e., from 
 
 If the workspace has logarithm binning, then the Mantid algorithms pair, ConvertToHistogram() and ConvertToPointData(), cannot return a workspace with the exactly same binning.
 
-## GUI Features ##
+## GUI
+
+### Overview
 
 **Chopping Data**
 
  * Chop a run by
   + time
   + sample log value
-  + arbitrary time segements
+  + arbitrary time segments
  * Save the chopped data to NeXus files;
  * Reduce the chopped data and save to GSAS files;
  * Set up time segments from plotted sample log interactively;
  * Visualize chopped and reduced data;
+
+### Event filtering (data chopping) assistant UI
+
+ - [] Use case 1: switch to _manual mode_ and there is no previously selected or loaded slicers
+   - remove all the highlighted slicers on sample log
+   - show the slicer table
+
+- [] Use case 2: switch to _manual mode_ and there is previously selected or loaded slicers
+   - remove all the highlighted slicers on sample log
+   - show the slicer table
+   - draw slicers (indicators) on graph
+
+- [] Use case 3: switch from _manual mode_ to others
+   -  remove all the slicers (indicators) on graph
