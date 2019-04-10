@@ -2,9 +2,9 @@ Welcome to the PyVDrive User Manual!
 
 ## Quick Start!
 
-* [Launch PyVDrive](https://github.com/neutrons/PyVDrive/wiki/IPython-VDRIVE-command-Console-UI)
-
 * [Cheat sheet]() for VDRIVE/PyVDrive reduction commands
+
+* [Launch PyVDrive](https://github.com/neutrons/PyVDrive/wiki/IPython-VDRIVE-command-Console-UI)
 
 ## PyVDrive GUI
 
