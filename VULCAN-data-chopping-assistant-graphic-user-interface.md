@@ -14,6 +14,8 @@ On SNS's analysis cluster,
 
 VDRIVE requires a GAS-compatible single peak file to do single peak fitting.  Here introduces the workflow to select and export peaks.
 
-- Load Data (raw NeXus) ![Step 1](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/chop_view/chop_01_load_data.png)
+- Load Data (raw NeXus) 
+  ![Step 1](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/chop_view/chop_01_load_data.png)
 
-- Plot sample log to slice against ![Step 2](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/chop_view/chop_02_view_logs.png)
+- Plot sample log to slice against 
+  ![Step 2](https://github.com/neutrons/PyVDrive/blob/master/docs/source/images/chop_view/chop_02_view_logs.png)
