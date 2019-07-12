@@ -4,4 +4,4 @@
 1. Update latest calibration 
    1. starting date
    1. file names
-  in pyvdrive/lib/reductionmanager.py
+in pyvdrive/lib/reductionmanager.py
